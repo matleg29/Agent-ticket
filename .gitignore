@@ -1,5 +1,3 @@
 .DS_Store
-node_modules/
-.venv*/
-*.tmp
-*.log
+# Dossier de travail de l'agent, si vous le lancez depuis ce dépôt
+tickets/
